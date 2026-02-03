@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @char00422
-- 🌱 I’m currently in btech 3rd year...
+- 👋 Hi, I’m Charu Dwivedi
 - 😄 Pronouns: she/her
   
 
